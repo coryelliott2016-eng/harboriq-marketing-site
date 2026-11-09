@@ -28,15 +28,16 @@ Every gate is **pending** unless release-specific evidence and an accountable ow
 - [Marketing CI run 41547991333](https://github.com/coryelliott2016-eng/harboriq-marketing-site/actions/runs/41547991333), 2026-11-02: build and secret scan succeeded. This is marketing-repository evidence only.
 - Build job `125628168516` logs show the production dependency audit exited 1 with **18 advisories (10 moderate, 7 high, 1 critical)**; workflow uses `continue-on-error: true`. These are historical audit results, not a fresh dependency scan or proof of exploitability. Examples include `proxy-addr`, `path-to-regexp`, `source-map-js`, and `zod`; triage against deployment is required. No dependency or lockfile change is made by this copy audit.
 - Initial PR CI run `42603015851` at planning SHA `2f7f5629fbf9920df1b8be7ff9cff1e1de77a0cd`: `action_required`, zero jobs/logs returned. This is not a successful check of the updated PR. Do not approve or rerun without the repository owner's authorization.
+- Implementation PR CI [run 42604319507](https://github.com/coryelliott2016-eng/harboriq-marketing-site/actions/runs/42604319507) at `3522a9136fce8331b39ebf8ecd4d8b96fe6fbcce`: also `action_required`, zero jobs/logs returned. Owner action remains required; local success does not replace authorized PR CI.
 
 ## Local validation of this PR
 
-Validation date: 2026-11-09. Commands run from the repository root. This section describes local marketing validation, not SaaS, production, or acceptance evidence.
+Validation date: 2026-11-09. Implementation/tested marketing commit: `3522a9136fce8331b39ebf8ecd4d8b96fe6fbcce` (not a deployed release SHA). Builds ran on the same implementation before commit; typechecks and both test suites passed again on that commit. Subsequent changes only record these results. Commands run from the repository root. This section describes local marketing validation, not SaaS, production, or acceptance evidence.
 
 | Command / check | Result |
 | --- | --- |
 | `npm ci --no-audit --no-fund` | Passed; existing lockfile retained; deprecation/install-script warnings emitted |
-| `node --test tests/claims.test.mjs` | Passed after copy updates; initial failure confirmed stale About claims were detected; includes matching homepage/FAQ/structured-data guard |
+| `node --test tests/claims.test.mjs` | Passed: 4 source-level marketing claim tests, 0 failures; initial failure confirmed stale About claims were detected; includes matching homepage/FAQ/structured-data guard |
 | `npm run check` | Passed after copy updates |
 | `npm run check:api` | Passed |
 | `npm run test:api` | Passed: 13 marketing API runtime tests, 0 failures; fail-closed paths tested without live storage/provider |
@@ -44,8 +45,15 @@ Validation date: 2026-11-09. Commands run from the repository root. This section
 | `npx vite build` | Passed: existing CI client production build |
 | Existing CI fundraising/certification `grep -rInE` guards against `client/src`, `api`, `server` (and `scripts` for fundraising) | Passed: no matches; exact patterns remain in `.github/workflows/ci.yml` |
 | `git diff --check` | Passed |
-| Manual local smoke checks, secret scan, CodeQL | Pending completion; results will be recorded before this task is finalized |
+| `npx vite preview --host 127.0.0.1 --port 4173` plus Playwright browser tools | Local production-client smoke check passed: 16 routes plus not-found rendered expected headings/titles/canonicals; no targeted stale claims in rendered text; investor status button scrolled to section, FAQ JSON-LD held revised availability answer, retained portrait loaded |
+| Changed-file secret scan | Passed: no secrets detected before implementation commit |
+| CodeQL | Passed on implementation commit: 0 JavaScript alerts, 0 Actions alerts |
+| Read-only change review | No significant issues found |
 
 Build warnings: PostCSS plugin omits the `from` option; a minified client chunk exceeds 500 kB. No new build/lint tooling or dependencies were added. There is no separate lint script in `package.json`.
+
+The browser check used local static Vite preview, not production. Forms correctly showed unavailable state; no inquiry was submitted. Local `/api/*` requests were static-server fallbacks, not live API or persistence evidence. The browser console showed an autocomplete advisory on the team-token input, with no runtime error observed. The default local build canonical origin was `https://harboriq.com`; this is build behavior, not verification of domain ownership or DNS. The current portrait loaded; it is not the requested new photograph.
+
+Remaining blockers: supplied photograph ingestion; legal review of stage/scope wording; owner review of branch protection and domain/access recovery; advisory triage; current authorized PR CI; and every SaaS acceptance/release gate above. No production changes were made.
 
 No persisted SaaS workflow, two-tenant exercise, payment, email delivery, backup restoration, live assistant response, or full production browser E2E has been executed in this task. Closing these gates requires separate authorized work and evidence, not stronger marketing wording.
