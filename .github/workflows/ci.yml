@@ -30,6 +30,7 @@ jobs:
       - name: Block unapproved public claims
         run: |
           set -e
+          node --test tests/claims.test.mjs
           # Fundraising terms stay off the public site until counsel approves (MARKETING_SITE_REVIEW S7).
           if grep -rInE '\$1\.5M|\$15M|1,500,000|15,000,000|post-money SAFE' client/src api server scripts; then
             echo "::error::Public fundraising terms found"; exit 1; fi

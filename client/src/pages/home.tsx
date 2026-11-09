@@ -45,7 +45,7 @@ import dockImage from "@/assets/founder-on-water.jpg";
 const homeFaqs = [
   {
     q: "Is HarborIQ live and usable today?",
-    a: "The platform is built and internally tested — 17 development phases complete with 824 automated tests — and HarborIQ is now opening a limited early-access pilot. It is pre-pilot, so there are no customer case studies or uptime statistics to publish yet, and we will not invent them.",
+    a: "The public marketing site is available, but that does not verify SaaS production readiness. Contact Cory to discuss current availability, demo scope, and pilot requirements. We do not publish unsupported completion metrics, customer counts, or revenue claims.",
   },
   {
     q: "Does the field app really work offline?",
@@ -65,7 +65,7 @@ const homeFaqs = [
   },
   {
     q: "Who is building this?",
-    a: "Cory Elliott — an ABYC-certified marine technician who built and ran Off the Hook Marine Specialist in Sarasota, worked at Cannons Marina, holds an MBA from CU Boulder's Leeds School of Business, and came out of aviation maintenance and airline operations.",
+    a: "Cory Elliott is the founder of HarborIQ, Inc., a Florida corporation developing software for marine-service businesses.",
   },
 ];
 
@@ -133,9 +133,9 @@ export default function Home() {
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/55">
               {[
-                "17 of 17 build phases complete",
-                "824 automated tests",
-                "Built to an OWASP ASVS Level 3 standard",
+                "Marine-specific workflow scope",
+                "Interface previews with sample data",
+                "Ask about current availability",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-1.5">
                   <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-teal-400" aria-hidden="true" />
@@ -159,8 +159,7 @@ export default function Home() {
             </h2>
             <p className="mt-3 text-base text-white/65">
               Eight of the interfaces your team would use every day. These are interface previews
-              rendered with sample data — HarborIQ is pre-pilot, so we are not going to show you
-              someone else&apos;s dashboard and call it a case study.
+              rendered with sample data, not customer accounts or evidence of live adoption.
             </p>
           </div>
           <ProductTour source="home" className="mt-10" />
@@ -260,9 +259,8 @@ export default function Home() {
                 ))}
               </ul>
               <p className="mt-6 text-xs text-muted-foreground">
-                We describe outcomes, not percentages. HarborIQ is pre-pilot, so any efficiency
-                figure we published today would be a guess — the ROI calculator below runs on{" "}
-                <em>your</em> numbers instead.
+                These are intended outcomes, not measured results. The illustrative ROI calculator
+                below uses <em>your</em> assumptions, not verified customer performance.
               </p>
             </div>
             <div className="relative overflow-hidden rounded-xl border border-card-border">
@@ -443,22 +441,20 @@ export default function Home() {
                 Born at the dock
               </span>
               <h2 className="mt-4 font-display text-xl font-bold text-white">
-                HarborIQ wasn&apos;t designed in an office. It was designed at the dock.
+                A founder-led focus on marine-service work.
               </h2>
               <p className="mt-4 text-base text-white/70">
-                HarborIQ is built by the ABYC-certified marine technician behind{" "}
-                <span className="font-semibold text-white">Off the Hook Marine Specialist</span>, his
-                own mobile marine repair business in Sarasota, Florida. Vessel records, work orders,
-                dispatch, and invoicing were shaped by real service calls — electrical diagnostics,
-                repowers, dockside repairs — not by guesses about how the trade works.
+                Cory Elliott founded HarborIQ to focus on marine-service coordination. The product
+                thesis connects vessel records, work orders, dispatch, and invoicing around the
+                realities of work at the dock and in the yard.
               </p>
               <p className="mt-4 text-base text-white/70">
-                That shop is the proving ground for the workflows: if a screen doesn&apos;t survive a
-                humid afternoon on a transom with greasy hands, it doesn&apos;t ship.
+                Intended workflows need validation with marine-service teams. Ask Cory about the
+                product scope, release evidence, and priorities for pilot evaluation.
               </p>
               <ul className="mt-6 flex flex-wrap gap-2" data-testid="list-founder-chips">
                 {[
-                  { icon: BadgeCheck, label: "ABYC-certified technician" },
+                  { icon: BadgeCheck, label: "Founder-led product thesis" },
                   { icon: Wrench, label: "Mobile marine repair" },
                   { icon: MapPin, label: "Sarasota, FL" },
                 ].map((chip) => (

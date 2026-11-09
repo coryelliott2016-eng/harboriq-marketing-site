@@ -97,8 +97,8 @@ export function SolutionPage({
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <h2 className="font-display text-lg font-bold text-white">{previewHeading}</h2>
             <p className="mt-3 max-w-2xl text-base text-white/60">
-              Interface previews with sample data — HarborIQ is pre-pilot, so nothing here is a real
-              customer&apos;s account.
+              Intended workflows shown through interface previews with sample data, not customer
+              accounts. Marketing-site availability does not verify SaaS production readiness.
             </p>
             <ProductTour source={`solutions/${source}`} surfaceIds={previewSurfaces} className="mt-8" />
           </div>

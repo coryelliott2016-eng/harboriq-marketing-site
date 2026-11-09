@@ -9,7 +9,7 @@ import dockImage from "@/assets/founder-on-water.jpg";
 export default function About() {
   usePageMeta({
     title: "About",
-    description: "HarborIQ was built by Cory Elliott, an ABYC-certified marine technician behind Off the Hook Marine Specialist in Sarasota, Florida — software written from inside the trade.",
+    description: "Meet HarborIQ founder Cory Elliott and explore the marine-service workflow thesis behind HarborIQ, Inc., a Florida corporation.",
     path: "/about",
   });
 
@@ -19,7 +19,7 @@ export default function About() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <span className="text-xs font-semibold uppercase tracking-wide text-amber-400">About</span>
           <h1 className="mt-4 text-xl font-display font-bold text-white">
-            Built by someone who kept hearing the same complaint from the docks
+            A founder-led focus on marine-service coordination
           </h1>
         </div>
       </section>
@@ -29,25 +29,19 @@ export default function About() {
           <div className="grid gap-10 lg:grid-cols-[1fr,320px] lg:items-start">
             <div className="prose prose-sm max-w-none dark:prose-invert">
               <p className="text-base text-muted-foreground">
-                HarborIQ is built and maintained by Cory Elliott. The product started from a simple
-                observation: marine service businesses — mobile mechanics, boatyards, and marinas —
-                were running on notebooks, text threads, and spreadsheets, while the software built
-                for other trades didn't fit how marine work actually happens: intermittent
-                connectivity, vessel-specific history, and slip-based logistics that generic
-                field-service tools don't model well.
+                Cory Elliott is the founder of HarborIQ, Inc., a Florida corporation. HarborIQ is
+                developing software for mobile marine mechanics, boatyards, and marinas, with a
+                focus on vessel-specific history, field coordination, and customer communication.
               </p>
               <p className="text-base text-muted-foreground mt-4">
-                That observation wasn't secondhand. Cory is an ABYC-certified marine service
-                technician and runs{" "}
-                <span className="font-semibold text-foreground">Off the Hook Marine Specialist</span>,
-                a mobile marine repair business in Sarasota, Florida — dockside electrical work,
-                repowers, and diagnostics on other people's boats, on other people's schedules.
+                The thesis is that connected records can help teams spend less time reconstructing
+                the context of a job. That needs validation with intended users, not assumptions
+                about measured outcomes or customer adoption.
               </p>
               <p className="text-base text-muted-foreground mt-4">
-                HarborIQ was built to be marine-specific from the ground up — CRM, explainable
-                dispatch, Stripe-based invoicing, marina and slip management, an offline field app,
-                and a customer portal, all built to a Zero-Trust, OWASP ASVS Level 3 security
-                standard from the start rather than retrofitted later.
+                The intended product scope includes CRM, explainable dispatch, Stripe-based invoicing,
+                marina and slip management, an offline field app, and a customer portal. Marketing-site
+                availability does not verify SaaS production readiness.
               </p>
               <p className="text-base text-muted-foreground mt-4">
                 The mission is straightforward: give marine service businesses of any size — from a
@@ -58,7 +52,7 @@ export default function About() {
             <div className="rounded-xl border border-card-border overflow-hidden">
               <img
                 src={founderImage}
-                alt="Cory Elliott, founder and CEO of HarborIQ, at Spartan College of Aeronautics and Technology"
+                alt="Cory Elliott, founder of HarborIQ"
                 width={1200}
                 height={1500}
                 loading="lazy"
@@ -69,7 +63,7 @@ export default function About() {
             </div>
           </div>
 
-          {/* Off the Hook — origin story */}
+          {/* Marine workflow thesis */}
           <div
             id="off-the-hook"
             className="mt-16 scroll-mt-20 overflow-hidden rounded-xl border border-white/10 bg-brand-950"
@@ -92,30 +86,25 @@ export default function About() {
                   Born at the dock
                 </span>
                 <h2 className="mt-4 text-xl font-display font-bold text-white">
-                  Off the Hook Marine Specialist — where the workflows came from
+                  Keep the job connected from dock to desk
                 </h2>
                 <p className="mt-4 text-base text-white/70">
-                  Running a mobile repair business means the paperwork problem is not theoretical.
-                  Vessel history lived in a notebook in the van. Job notes were a photo and a text
-                  thread. Invoices were written up at the kitchen table hours after the work was
-                  finished, from memory, with the hull ID guessed and the parts list half-remembered.
-                  Every hour spent reconstructing a job was an hour not spent turning wrenches.
+                  A marine-service job can involve vessel history, findings recorded at the dock,
+                  parts, estimates, and follow-up. When those details are spread across notebooks
+                  and message threads, handoffs can become harder to follow.
                 </p>
                 <p className="mt-4 text-base text-white/70">
-                  HarborIQ started as the fix for that — built first for the founder's own shop.
-                  Vessel records because you need last season's impeller change before you quote this
-                  one. Work orders because a job is a sequence of findings, not a line item. Dispatch
-                  because the route between three marinas decides whether the day works. Invoicing at
-                  the dock because payment collected on-site is payment collected.
+                  HarborIQ is intended to connect vessel records with work orders, scheduling,
+                  and invoicing. The aim is a shared view of the job for the office, technicians,
+                  and customer, rather than another isolated record.
                 </p>
                 <p className="mt-4 text-base text-white/70">
-                  Off the Hook remains the proving ground: every workflow shipped in HarborIQ was
-                  shaped by real service calls before it was generalized into a platform for the rest
-                  of the industry.
+                  Pilot evaluation should test that thesis against real requirements. Contact Cory
+                  to discuss current scope, release evidence, and evaluation priorities.
                 </p>
                 <ul className="mt-6 flex flex-wrap gap-2" data-testid="list-off-the-hook-chips">
                   {[
-                    { icon: BadgeCheck, label: "ABYC-certified technician" },
+                    { icon: BadgeCheck, label: "Founder-led product thesis" },
                     { icon: Wrench, label: "Mobile marine repair" },
                     { icon: MapPin, label: "Sarasota, FL" },
                   ].map((chip) => (
@@ -144,8 +133,8 @@ export default function About() {
 
           <div className="mt-16 grid gap-6 sm:grid-cols-3">
             <ValueCard icon={Compass} title="Marine-specific" body="Built around vessels, slips, and dock realities — not adapted from generic field service software." />
-            <ValueCard icon={Anchor} title="Built to ship" body="17 build phases delivered — CRM, dispatch, invoicing, marina management, offline app, and portal, all working." />
-            <ValueCard icon={ShieldCheck} title="Security-first" body="Zero Trust and OWASP ASVS Level 3 principles applied from the first phase, not bolted on at the end." />
+            <ValueCard icon={Anchor} title="Connected scope" body="Intended CRM, dispatch, invoicing, marina, field app, and portal workflows — ask about current availability." />
+            <ValueCard icon={ShieldCheck} title="Evidence before promises" body="Review the stated security architecture alongside release-specific verification, not as a certification or guarantee." />
           </div>
         </div>
       </section>

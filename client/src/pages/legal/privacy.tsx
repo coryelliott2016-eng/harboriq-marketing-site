@@ -15,7 +15,7 @@ export default function Privacy() {
       eyebrow="Legal · Privacy"
       title="Privacy Policy"
       path="/privacy"
-      intro="What we collect, why we collect it, and what we do not do with it. HarborIQ is pre-launch, so this policy describes a small, deliberately narrow set of data practices."
+      intro="What we collect, why we collect it, and what we do not do with it. This policy describes data practices for this marketing website and early-access platform use."
       sections={[
         {
           id: "who-we-are",
@@ -29,8 +29,8 @@ export default function Privacy() {
                 platform when you use it as an early-access pilot participant.
               </p>
               <p>
-                HarborIQ is currently pre-pilot: we have no live customer base, and the volume of
-                personal information we hold is limited to inbound inquiries and pilot onboarding.
+                Marketing-site availability does not establish SaaS production readiness or customer
+                counts. The data practices described here cover inbound inquiries and pilot onboarding.
               </p>
             </>
           ),
@@ -198,7 +198,7 @@ export default function Privacy() {
           heading: "9. Changes to this policy",
           body: (
             <p>
-              We will update this policy as the product moves from pre-pilot to general availability
+              We will update this policy as the product and its availability change
               — particularly the vendor list and the retention terms. Material changes will be
               reflected in the effective date at the top of this page, and pilot participants will be
               notified by email.

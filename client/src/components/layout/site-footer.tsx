@@ -50,7 +50,7 @@ export function SiteFooter() {
             </nav>
           </div>
           <p className="max-w-3xl text-xs leading-relaxed text-white/60">
-            HarborIQ is in pre-pilot early access. Plan pricing shown on this site is draft
+            Marketing-site availability does not verify SaaS production readiness. Plan pricing shown on this site is draft
             early-access pricing and is subject to change. Interface images labeled &ldquo;Product
             preview&rdquo; are rendered with sample data, not customer accounts. Card payments are
             processed by Stripe; HarborIQ never stores card numbers.

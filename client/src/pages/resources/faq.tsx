@@ -42,11 +42,11 @@ const faqs = [
   },
   {
     q: "Is HarborIQ live? Do you have customers I can talk to?",
-    a: "Not yet. The platform is built and internally tested — 17 development phases complete with 824 automated tests — and early-access pilots are opening now. HarborIQ is pre-pilot, so there are no customers, case studies, testimonials, or uptime statistics to share, and we won't invent them. The founder's own marine service business, Off the Hook Marine Specialist, is the proving ground for the workflows, not a customer reference.",
+    a: "The public marketing site is available, but that does not verify SaaS production readiness. Contact Cory to discuss current availability, demo scope, and pilot requirements. We do not publish unsupported completion metrics, customer counts, or revenue claims.",
   },
   {
     q: "Are the product screenshots on this site real?",
-    a: "They are real renderings of HarborIQ's interfaces, populated with sample data, and each one is labeled \"Product preview.\" They are not screenshots of a customer's live account — because there isn't one yet.",
+    a: "They are interface renderings populated with sample data, and each one is labeled \"Product preview.\" They are not screenshots of customer accounts or evidence of live adoption.",
   },
   {
     q: "Can I bring my existing customer and vessel data over?",
@@ -69,7 +69,7 @@ const faqs = [
 export default function FAQ() {
   usePageMeta({
     title: "FAQ",
-    description: "Answers to the questions evaluators ask most about HarborIQ: who it's for, what ships today, how security works, pricing, and data migration.",
+    description: "Answers for HarborIQ evaluators: intended workflows, release status, security policies, draft pricing, and data migration inquiries.",
     path: "/resources/faq",
   });
 
