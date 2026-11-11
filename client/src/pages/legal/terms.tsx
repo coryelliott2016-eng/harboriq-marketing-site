@@ -35,8 +35,8 @@ export default function Terms() {
           body: (
             <>
               <p>
-                HarborIQ is in early access. The platform has completed 17 internal development
-                phases with 824 automated tests, and it is not yet in general availability. There is
+                This website describes intended platform capabilities, not verified SaaS production
+                readiness. Contact us about current early-access availability. There is
                 no published service-level agreement, no uptime guarantee, and no third-party
                 security certification.
               </p>

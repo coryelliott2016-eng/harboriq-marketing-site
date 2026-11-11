@@ -17,7 +17,7 @@ export interface FeaturePillar {
   details: string[];
 }
 
-// Every claim below maps to a real shipped capability per the HarborIQ PRD —
+// Intended capability scope per the HarborIQ PRD —
 // no invented metrics, integrations, or capabilities.
 export const featurePillars: FeaturePillar[] = [
   {

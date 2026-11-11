@@ -36,11 +36,11 @@ export default function Features() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <span className="text-xs font-semibold uppercase tracking-wide text-amber-400">Features</span>
           <h1 className="mt-4 text-xl font-display font-bold text-white max-w-2xl">
-            Every capability, tied to a real shipped feature
+            Intended capabilities, organized around marine-service work
           </h1>
           <p className="mt-4 max-w-2xl text-base text-white/70">
-            No roadmap promises — everything below is built and working across HarborIQ's CRM,
-            dispatch, invoicing, marina, field app, and portal modules.
+            Explore the intended CRM, dispatch, invoicing, marina, field app, and portal workflows.
+            Interface previews are not verification of SaaS production readiness; ask about current availability.
           </p>
         </div>
       </section>
